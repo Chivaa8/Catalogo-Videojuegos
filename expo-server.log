@@ -1,0 +1,12 @@
+Starting project at C:\Users\Chiva\Desktop\CatalogoInteractivoReactNative
+Starting Metro Bundler
+
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+iOS node_modules\expo\AppEntry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+iOS node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓░░░░░░░░░ 45.0% (232/346)
+iOS node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.7% (672/691)
+iOS Bundled 8601ms node_modules\expo\AppEntry.js (714 modules)
+iOS node_modules\expo\AppEntry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 34ms node_modules\expo\AppEntry.js (1 module)
