@@ -1,13 +1,21 @@
 import { Image, StyleSheet, Text, View } from "react-native";
 
-export function GameDetail({ game }) {
+const DEFAULT_LABELS = {
+  detailTitle: "Ficha del videojuego",
+  platform: "Plataforma",
+  genre: "Genero",
+  release: "Lanzamiento",
+  duration: "Duracion",
+};
+
+export function GameDetail({ game, labels = DEFAULT_LABELS }) {
   return (
     <View style={styles.container}>
       <Image source={typeof game.image === "string" ? { uri: game.image } : game.image} style={styles.hero} resizeMode="contain" />
 
       <View style={styles.titleRow}>
         <View style={styles.titleColumn}>
-          <Text style={styles.label}>Fitxa del videojoc</Text>
+          <Text style={styles.label}>{labels.detailTitle}</Text>
           <Text style={styles.title}>{game.title}</Text>
         </View>
         <View style={styles.scoreBox}>
@@ -19,19 +27,19 @@ export function GameDetail({ game }) {
 
       <View style={styles.infoGrid}>
         <View style={styles.infoItem}>
-          <Text style={styles.infoLabel}>Plataforma</Text>
+          <Text style={styles.infoLabel}>{labels.platform}</Text>
           <Text style={styles.infoValue}>{game.platform}</Text>
         </View>
         <View style={styles.infoItem}>
-          <Text style={styles.infoLabel}>Genere</Text>
+          <Text style={styles.infoLabel}>{labels.genre}</Text>
           <Text style={styles.infoValue}>{game.genre}</Text>
         </View>
         <View style={styles.infoItem}>
-          <Text style={styles.infoLabel}>Llancament</Text>
+          <Text style={styles.infoLabel}>{labels.release}</Text>
           <Text style={styles.infoValue}>{game.releaseDate}</Text>
         </View>
         <View style={styles.infoItem}>
-          <Text style={styles.infoLabel}>Durada</Text>
+          <Text style={styles.infoLabel}>{labels.duration}</Text>
           <Text style={styles.infoValue}>{game.hours}</Text>
         </View>
       </View>
